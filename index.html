@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a1931;
+  --navy-2: #12294d;
+  --red: #c8102e;
+  --red-dark: #9c0b23;
+  --paper: #f4f1ea;
+  --white: #ffffff;
+  --ink: #101418;
+  --muted: #5b6673;
+  --line: #d8d2c5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--navy); color: var(--ink); font-family: 'Barlow', system-ui, sans-serif; }
+.font-display { font-family: 'Oswald', 'Arial Narrow', sans-serif; }
+a { color: inherit; }
+button { font-family: inherit; }
+::selection { background: var(--red); color: white; }
